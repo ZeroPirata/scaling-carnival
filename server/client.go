@@ -70,7 +70,6 @@ func (s *ClientService) CriarTransacao(ctx context.Context, params *server_pb.Cr
 	s.Armazem.AdicionarTransacao(modelos.Transacoes{
 		Valor:         valorTransacao,
 		DataTransicao: dataHoraTransacao,
-		Uptime:        time.Now().UTC(),
 	})
 
 	msgSucesso := fmt.Sprintf("Transação criada com sucesso: dataHora (%s), valor (%.2f)",
