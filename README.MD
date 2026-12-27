@@ -4,7 +4,7 @@ Serviço gRPC em Go que recebe transações e calcula estatísticas de um perío
 
 As transações ficam em memória, protegidas para acesso simultâneo, e se perdem quando o serviço para. As métricas no formato do Prometheus foram escritas sem usar a biblioteca oficial.
 
-**Tecnologias:** Go 1.24, gRPC, Protocol Buffers, Nginx e Docker.
+**Tecnologias:** Go, gRPC, Protocol Buffers, Nginx e Docker.
 
 ## Métodos
 
@@ -26,7 +26,7 @@ Sem transações no período, `GetEstatistica` devolve zero em todos os campos.
 
 ## Como executar
 
-Com Go 1.24 ou mais novo:
+Com Go 1.23.5 ou mais novo:
 
 ```bash
 go run ./cmd -debug
