@@ -1,6 +1,6 @@
 package disk
 
-import "desafio-itau-back-grpc/modelos"
+import "transacoes-grpc/modelos"
 
 func (a *Armazem) Transacoes() []modelos.Transacoes {
 	a.mu.RLock() // Bloqueio para leitura

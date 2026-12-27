@@ -1,7 +1,7 @@
 package server
 
 import (
-	"desafio-itau-back-grpc/modelos"
+	"transacoes-grpc/modelos"
 	"log"
 	"net/http"
 )

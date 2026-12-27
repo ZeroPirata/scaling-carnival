@@ -1,6 +1,6 @@
 syntax = "proto3";
 
-package itauchallenge;
+package transacoes;
 
 import "google/protobuf/empty.proto";
 

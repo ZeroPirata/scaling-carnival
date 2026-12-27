@@ -1,7 +1,7 @@
 package utils
 
 import (
-	"desafio-itau-back-grpc/modelos"
+	"transacoes-grpc/modelos"
 	"reflect"
 	"testing"
 	"time"
@@ -95,7 +95,7 @@ func TestFiltrarElementosPorTempo(t *testing.T) {
 			// ou importado corretamente se estiver em outro lugar.
 			// Se `FiltrarElementosPorTempo` estiver no pacote `utils` (onde está o teste),
 			// a chamada é direta. Se estiver em outro, seria `outro_pacote.FiltrarElementosPorTempo`.
-			// Pelo seu comando `desafio-itau-back-grpc/utils`, parece que a função e o teste
+			// Pelo seu comando `transacoes-grpc/utils`, parece que a função e o teste
 			// estão no mesmo pacote `utils`.
 			resultado := FiltrarElementosPorTempo(tc.todosElementos, tc.limiteInferior)
 

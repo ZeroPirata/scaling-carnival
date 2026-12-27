@@ -1,13 +1,13 @@
 package main
 
 import (
-	"desafio-itau-back-grpc/bootstrap"
-	"desafio-itau-back-grpc/disk"
-	"desafio-itau-back-grpc/logger"
-	"desafio-itau-back-grpc/middleware"
-	"desafio-itau-back-grpc/modelos"
-	"desafio-itau-back-grpc/server"
-	server_pb "desafio-itau-back-grpc/server/pb"
+	"transacoes-grpc/bootstrap"
+	"transacoes-grpc/disk"
+	"transacoes-grpc/logger"
+	"transacoes-grpc/middleware"
+	"transacoes-grpc/modelos"
+	"transacoes-grpc/server"
+	server_pb "transacoes-grpc/server/pb"
 	"flag"
 	"os"
 	"os/signal"
@@ -20,13 +20,13 @@ func main() {
 	debug := flag.Bool("debug", false, "Habilita logs no console (stdout/stderr) em vez de arquivo.")
 	flag.Parse()
 
-	bootstrap.InitLogger(*debug, "itau-desafio-grpc")
+	bootstrap.InitLogger(*debug, "transacoes-grpc")
 	bootstrap.LoadEnv()
 
 	logger.AppLogger.Info("Iniciando serviços...")
 	registroDeMetricas := modelos.NovoRegistro()
 
-	middleware.SetupMetricas(registroDeMetricas, "itau-desafio-grpc")
+	middleware.SetupMetricas(registroDeMetricas, "transacoes_grpc")
 
 	portaMetricas := os.Getenv("METRICS_PORT")
 	if portaMetricas == "" {

@@ -1,7 +1,7 @@
 package utils
 
 import (
-	"desafio-itau-back-grpc/modelos"
+	"transacoes-grpc/modelos"
 	"time"
 )
 

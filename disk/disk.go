@@ -2,9 +2,9 @@
 package disk
 
 import (
-	"desafio-itau-back-grpc/logger"
-	"desafio-itau-back-grpc/modelos"
-	"desafio-itau-back-grpc/utils"
+	"transacoes-grpc/logger"
+	"transacoes-grpc/modelos"
+	"transacoes-grpc/utils"
 	"sync"
 )
 

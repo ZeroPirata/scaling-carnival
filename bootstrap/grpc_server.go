@@ -1,7 +1,7 @@
 package bootstrap
 
 import (
-	"desafio-itau-back-grpc/logger"
+	"transacoes-grpc/logger"
 	"net"
 )
 
