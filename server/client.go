@@ -2,10 +2,10 @@ package server
 
 import (
 	"context"
-	"desafio-itau-back-grpc/disk"
-	"desafio-itau-back-grpc/logger"
-	"desafio-itau-back-grpc/modelos"
-	server_pb "desafio-itau-back-grpc/server/pb"
+	"transacoes-grpc/disk"
+	"transacoes-grpc/logger"
+	"transacoes-grpc/modelos"
+	server_pb "transacoes-grpc/server/pb"
 	"fmt"
 	"strings"
 	"time"

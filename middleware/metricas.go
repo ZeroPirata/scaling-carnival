@@ -2,8 +2,8 @@ package middleware
 
 import (
 	"context"
-	"desafio-itau-back-grpc/logger"
-	"desafio-itau-back-grpc/modelos"
+	"transacoes-grpc/logger"
+	"transacoes-grpc/modelos"
 	"net"
 	"strings"
 	"time"

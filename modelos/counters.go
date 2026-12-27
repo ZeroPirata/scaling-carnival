@@ -1,7 +1,7 @@
 package modelos
 
 import (
-	"desafio-itau-back-grpc/helper"
+	"transacoes-grpc/helper"
 	"fmt"
 	"io"
 	"sync"

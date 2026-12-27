@@ -1,6 +1,6 @@
 package bootstrap
 
-import "desafio-itau-back-grpc/logger"
+import "transacoes-grpc/logger"
 
 func InitLogger(debugMode bool, serviceName string) {
 	var minLevel logger.Level

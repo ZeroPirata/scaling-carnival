@@ -1,6 +1,6 @@
 package utils
 
-import "desafio-itau-back-grpc/modelos"
+import "transacoes-grpc/modelos"
 
 type EntidadeComValor interface {
 	ObterValorNumerico() float64

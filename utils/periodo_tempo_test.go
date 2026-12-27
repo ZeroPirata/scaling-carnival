@@ -1,7 +1,7 @@
 package utils
 
 import (
-	reallogger "desafio-itau-back-grpc/logger"
+	reallogger "transacoes-grpc/logger"
 	"testing"
 	"time"
 

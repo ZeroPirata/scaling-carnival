@@ -2,8 +2,8 @@ package server
 
 import (
 	"context"
-	"desafio-itau-back-grpc/logger"
-	server_pb "desafio-itau-back-grpc/server/pb"
+	"transacoes-grpc/logger"
+	server_pb "transacoes-grpc/server/pb"
 
 	"google.golang.org/protobuf/types/known/emptypb"
 )

@@ -1,4 +1,4 @@
-module desafio-itau-back-grpc
+module transacoes-grpc
 
 go 1.23.5
 
