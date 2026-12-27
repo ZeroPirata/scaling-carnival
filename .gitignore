@@ -1,3 +1,5 @@
 googleapis_protos/
 helpers
 .env
+var/log/
+tmp/*.exe
